@@ -1,0 +1,113 @@
+{
+  "title": "Sour Cream Masarepa Cakes",
+  "description": "A rich and creamy dish from the Mediterranean region, perfect for a comforting breakfast or brunch. The combination of white masarepa and lardons-render creates a unique flavor profile that's both familiar and exotic.",
+  "cuisine": "Mediterranean",
+  "diet": [
+    "flexitarian"
+  ],
+  "meal": "breakfast",
+  "ingredients": [
+    {
+      "name": "White Masarepa",
+      "amount": "2 cups",
+      "notes": ""
+    },
+    {
+      "name": "Lardons-Render",
+      "amount": "1 cup",
+      "notes": ""
+    },
+    {
+      "name": "Onion",
+      "amount": "1 medium",
+      "notes": ""
+    },
+    {
+      "name": "Garlic",
+      "amount": "2 cloves",
+      "notes": ""
+    },
+    {
+      "name": "Fresh Parsley",
+      "amount": "1/4 cup",
+      "notes": ""
+    },
+    {
+      "name": "Sour Cream",
+      "amount": "1 cup",
+      "notes": ""
+    },
+    {
+      "name": "Egg",
+      "amount": "1",
+      "notes": ""
+    },
+    {
+      "name": "Salt",
+      "amount": "1 tsp",
+      "notes": ""
+    },
+    {
+      "name": "Black Pepper",
+      "amount": "1/2 tsp",
+      "notes": ""
+    },
+    {
+      "name": "Grated Cheddar",
+      "amount": "1/2 cup",
+      "notes": ""
+    }
+  ],
+  "instructions": [
+    "Preheat the raclette-grill to 375°F.",
+    "In a large bowl, combine the white masarepa, lardons-render, onion, garlic, salt, and black pepper.",
+    "Mix well to combine.",
+    "Add the sour cream and egg, and mix until a crumbly dough forms.",
+    "Knead the dough for 5 minutes, until it's smooth and pliable.",
+    "Divide the dough into 4 equal pieces and shape each piece into a round cake.",
+    "Place the cakes on the raclette-grill and cook for 20 minutes, or until golden brown.",
+    "Top each cake with a spoonful of sour cream and some grated cheddar cheese."
+  ],
+  "prepTimeMin": 10,
+  "cookTimeMin": 20,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "difficulty": "medium",
+  "tags": [
+    "breakfast",
+    "comfort-food",
+    "european",
+    "mediterranean",
+    "one-pan"
+  ],
+  "nutrition": {
+    "calories": 420,
+    "protein": 24,
+    "carbs": 40,
+    "fat": 24
+  },
+  "slug": "\ntype-string",
+  "source": "cerebras-llama3.1-8b",
+  "canonicalUrl": "https://foodrecipes.page/r/\ntype-string",
+  "providerUsed": "cerebras-llama3.1-8b",
+  "createdAt": "2026-05-20T19:27:31Z",
+  "axes": {
+    "flavor": "sour",
+    "texture": "creamy",
+    "mood": "comforting",
+    "technique": "lardons-render",
+    "primaryIngredient": "white masarepa",
+    "diet": "flexitarian",
+    "region": null,
+    "cuisineAdjective": null,
+    "mainIngredient": {
+      "type": "string"
+    },
+    "descriptor": {
+      "type": "string"
+    },
+    "dishForm": {
+      "type": "string"
+    }
+  }
+}
